@@ -1,0 +1,28 @@
+{
+  "name": "campus-complaint-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Campus complaint and maintenance management system for COMSATS Sahiwal Campus",
+  "scripts": {
+    "install:all": "npm install",
+    "dev:server": "node server/server.js",
+    "dev:client": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "start": "node server/server.js",
+    "test": "node --test",
+    "db:reset": "node server/scripts/reset-db.js",
+    "db:export": "node server/scripts/export-db.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.14"
+  }
+}
